@@ -1,0 +1,3244 @@
+{
+ "version": 1,
+ "model": "mobileclip2_s2",
+ "dim": 512,
+ "count": 15988,
+ "classes": [
+  {
+   "name": "achar",
+   "start": 0,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC509",
+   "dish": "Mixed vegetable pickle (Sabziyoon ka achaar)",
+   "plate": false
+  },
+  {
+   "name": "adhirasam",
+   "start": 48,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "aloo gobi",
+   "start": 96,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC171",
+   "dish": "Potato cauliflower (Aloo gobhi)",
+   "plate": false
+  },
+  {
+   "name": "aloo matar",
+   "start": 144,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC190",
+   "dish": "Pea potato curry (Aloo matar)",
+   "plate": false
+  },
+  {
+   "name": "aloo methi",
+   "start": 192,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC175",
+   "dish": "Potato fenugreek (Aloo methi)",
+   "plate": false
+  },
+  {
+   "name": "aloo paratha",
+   "start": 240,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC098",
+   "dish": "Potato parantha/paratha (Aloo ka parantha/paratha)",
+   "plate": false
+  },
+  {
+   "name": "aloo puri",
+   "start": 288,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC107",
+   "dish": "Poori",
+   "plate": true
+  },
+  {
+   "name": "aloo shimla mirch",
+   "start": 336,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC172",
+   "dish": "Potato capsicum (Shimla mirch aloo)",
+   "plate": false
+  },
+  {
+   "name": "aloo tikki",
+   "start": 384,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC366",
+   "dish": "Vegetable cutlet",
+   "plate": false
+  },
+  {
+   "name": "amritsari kulcha",
+   "start": 432,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "anarsa",
+   "start": 480,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "anda curry",
+   "start": 528,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP240",
+   "dish": "Egg curry (Anda curry)",
+   "plate": false
+  },
+  {
+   "name": "appam",
+   "start": 576,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP153",
+   "dish": "Appam",
+   "plate": false
+  },
+  {
+   "name": "apple pie",
+   "start": 624,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC403",
+   "dish": "Apple cinnamon pie",
+   "plate": false
+  },
+  {
+   "name": "apple",
+   "start": 672,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "ariselu",
+   "start": 720,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "badam milk",
+   "start": 768,
+   "count": 35,
+   "kind": "proxy",
+   "code": "ASC016",
+   "dish": "Banana milkshake (Kele milkshake)",
+   "plate": false
+  },
+  {
+   "name": "bagels",
+   "start": 803,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "baingan bharta",
+   "start": 851,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC177",
+   "dish": "Brinjal bhartha (Baingan ka bhartha)",
+   "plate": false
+  },
+  {
+   "name": "baklava",
+   "start": 899,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "balushahi",
+   "start": 941,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "banana chips",
+   "start": 989,
+   "count": 47,
+   "kind": "exact",
+   "code": "OSR119",
+   "dish": "Banana chips (Kele ke chips)",
+   "plate": false
+  },
+  {
+   "name": "banana",
+   "start": 1036,
+   "count": 45,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "bandar laddu",
+   "start": 1081,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "basundi",
+   "start": 1129,
+   "count": 48,
+   "kind": "proxy",
+   "code": "OSR025",
+   "dish": "Thickened sweetened milk (Rabri)",
+   "plate": false
+  },
+  {
+   "name": "beetroot",
+   "start": 1177,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "besan cheela",
+   "start": 1225,
+   "count": 48,
+   "kind": "exact",
+   "code": "OSR100",
+   "dish": "Gram flour chilla/cheela (Besan chilla/cheela)",
+   "plate": false
+  },
+  {
+   "name": "besan laddu",
+   "start": 1273,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC343",
+   "dish": "Gram flour ladoo (Besan ladoo)",
+   "plate": false
+  },
+  {
+   "name": "bhatura",
+   "start": 1321,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC143",
+   "dish": "Bhatura",
+   "plate": false
+  },
+  {
+   "name": "bhel puri",
+   "start": 1369,
+   "count": 48,
+   "kind": "exact",
+   "code": "OSR114",
+   "dish": "Bhel puri ",
+   "plate": false
+  },
+  {
+   "name": "bhindi fry",
+   "start": 1417,
+   "count": 35,
+   "kind": "exact",
+   "code": "BFP269",
+   "dish": "Okra/Lady's fingers fry (Bhindi sabzi/sabji/subji)",
+   "plate": false
+  },
+  {
+   "name": "bhindi masala",
+   "start": 1452,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP269",
+   "dish": "Okra/Lady's fingers fry (Bhindi sabzi/sabji/subji)",
+   "plate": false
+  },
+  {
+   "name": "bibimbap",
+   "start": 1500,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "biryani",
+   "start": 1542,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC123",
+   "dish": "Vegetable biryani/biriyani",
+   "plate": false
+  },
+  {
+   "name": "biscuits",
+   "start": 1590,
+   "count": 34,
+   "kind": "proxy",
+   "code": "ASC453",
+   "dish": "Coffee biscuit",
+   "plate": false
+  },
+  {
+   "name": "black forest cake",
+   "start": 1624,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP485",
+   "dish": "Black forest gateau",
+   "plate": false
+  },
+  {
+   "name": "black tea",
+   "start": 1672,
+   "count": 37,
+   "kind": "proxy",
+   "code": "ASC001",
+   "dish": "Hot tea (Garam Chai)",
+   "plate": false
+  },
+  {
+   "name": "boiled egg",
+   "start": 1709,
+   "count": 32,
+   "kind": "exact",
+   "code": "ASC056",
+   "dish": "Boiled egg (Ubla anda)",
+   "plate": false
+  },
+  {
+   "name": "boondi laddu",
+   "start": 1741,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "boondi",
+   "start": 1789,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "bread omelette",
+   "start": 1837,
+   "count": 37,
+   "kind": "proxy",
+   "code": "ASC061",
+   "dish": "Plain omelette/omlet",
+   "plate": false
+  },
+  {
+   "name": "bread pakora",
+   "start": 1874,
+   "count": 35,
+   "kind": "exact",
+   "code": "ASC358",
+   "dish": "Bread pakora/pakoda",
+   "plate": false
+  },
+  {
+   "name": "brownie",
+   "start": 1909,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "bruschetta",
+   "start": 1957,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "bun maska",
+   "start": 1999,
+   "count": 37,
+   "kind": "proxy",
+   "code": "BFP122",
+   "dish": "Pizza",
+   "plate": false
+  },
+  {
+   "name": "burger",
+   "start": 2036,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC375",
+   "dish": "Vegetable burger",
+   "plate": false
+  },
+  {
+   "name": "burrito bowl",
+   "start": 2084,
+   "count": 36,
+   "kind": "proxy",
+   "code": "ASC113",
+   "dish": "Boiled rice (Uble chawal)",
+   "plate": false
+  },
+  {
+   "name": "burrito",
+   "start": 2120,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC096",
+   "dish": "Chapati/Roti",
+   "plate": false
+  },
+  {
+   "name": "butter chicken",
+   "start": 2168,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC242",
+   "dish": "Butter chicken",
+   "plate": false
+  },
+  {
+   "name": "butter naan",
+   "start": 2216,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC142",
+   "dish": "Naan",
+   "plate": false
+  },
+  {
+   "name": "cabbage",
+   "start": 2264,
+   "count": 45,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "caesar salad",
+   "start": 2309,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "cake",
+   "start": 2351,
+   "count": 47,
+   "kind": "proxy",
+   "code": "ASC428",
+   "dish": "Sponge cake ",
+   "plate": false
+  },
+  {
+   "name": "canned potatoes",
+   "start": 2398,
+   "count": 47,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "capsicum",
+   "start": 2445,
+   "count": 46,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "carrot cake",
+   "start": 2491,
+   "count": 42,
+   "kind": "exact",
+   "code": "OSR122",
+   "dish": "Carrot cake (Gajar ka cake)",
+   "plate": false
+  },
+  {
+   "name": "carrots",
+   "start": 2533,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "cauliflower",
+   "start": 2581,
+   "count": 36,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "chaas",
+   "start": 2617,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "chai",
+   "start": 2665,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC001",
+   "dish": "Hot tea (Garam Chai)",
+   "plate": false
+  },
+  {
+   "name": "chak hao kheer",
+   "start": 2713,
+   "count": 48,
+   "kind": "exact",
+   "code": "OSR011",
+   "dish": "Black rice kheer (Chak-hao kheer)",
+   "plate": false
+  },
+  {
+   "name": "cham cham",
+   "start": 2761,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP388",
+   "dish": "Chum chum",
+   "plate": false
+  },
+  {
+   "name": "chana masala",
+   "start": 2809,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC162",
+   "dish": "Chickpeas curry (Safed channa curry)",
+   "plate": false
+  },
+  {
+   "name": "chapati",
+   "start": 2857,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC096",
+   "dish": "Chapati/Roti",
+   "plate": false
+  },
+  {
+   "name": "cheesecake",
+   "start": 2905,
+   "count": 42,
+   "kind": "proxy",
+   "code": "OSR121",
+   "dish": "Mango cheesecake",
+   "plate": false
+  },
+  {
+   "name": "chhena kheeri",
+   "start": 2947,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "chicken 65",
+   "start": 2995,
+   "count": 35,
+   "kind": "proxy",
+   "code": "BFP420",
+   "dish": "Chicken pakora/pakoda",
+   "plate": false
+  },
+  {
+   "name": "chicken biryani",
+   "start": 3030,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC122",
+   "dish": "Mutton biryani/biriyani",
+   "plate": false
+  },
+  {
+   "name": "chicken curry",
+   "start": 3078,
+   "count": 47,
+   "kind": "exact",
+   "code": "ASC240",
+   "dish": "Chicken curry",
+   "plate": false
+  },
+  {
+   "name": "chicken fried rice",
+   "start": 3125,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC129",
+   "dish": "Chinese fried rice",
+   "plate": false
+  },
+  {
+   "name": "chicken korma",
+   "start": 3173,
+   "count": 36,
+   "kind": "proxy",
+   "code": "BFP194",
+   "dish": "Mutton korma",
+   "plate": false
+  },
+  {
+   "name": "chicken noodles",
+   "start": 3209,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC135",
+   "dish": "Chicken chowmein",
+   "plate": false
+  },
+  {
+   "name": "chicken nuggets",
+   "start": 3257,
+   "count": 40,
+   "kind": "proxy",
+   "code": "BFP420",
+   "dish": "Chicken pakora/pakoda",
+   "plate": false
+  },
+  {
+   "name": "chicken pizza",
+   "start": 3297,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP122",
+   "dish": "Pizza",
+   "plate": false
+  },
+  {
+   "name": "chicken pulao",
+   "start": 3345,
+   "count": 36,
+   "kind": "exact",
+   "code": "BFP142",
+   "dish": "Chicken pulao",
+   "plate": false
+  },
+  {
+   "name": "chicken razala",
+   "start": 3381,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP222",
+   "dish": "Chicken korma",
+   "plate": false
+  },
+  {
+   "name": "chicken shawarma",
+   "start": 3429,
+   "count": 35,
+   "kind": "proxy",
+   "code": "ASC243",
+   "dish": "Chicken kebab",
+   "plate": false
+  },
+  {
+   "name": "chicken tikka masala",
+   "start": 3464,
+   "count": 47,
+   "kind": "proxy",
+   "code": "BFP214",
+   "dish": "Shahi chicken masala",
+   "plate": false
+  },
+  {
+   "name": "chicken tikka",
+   "start": 3511,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC241",
+   "dish": "Tandoori chicken",
+   "plate": false
+  },
+  {
+   "name": "chicken wings",
+   "start": 3559,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "chikki",
+   "start": 3607,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC382",
+   "dish": "Peanut brittle (Moongfali ki chikki)",
+   "plate": false
+  },
+  {
+   "name": "chilli chicken",
+   "start": 3655,
+   "count": 35,
+   "kind": "proxy",
+   "code": "BFP420",
+   "dish": "Chicken pakora/pakoda",
+   "plate": false
+  },
+  {
+   "name": "chilli paneer",
+   "start": 3690,
+   "count": 37,
+   "kind": "exact",
+   "code": "ASC224",
+   "dish": "Chilli paneer",
+   "plate": false
+  },
+  {
+   "name": "chilli pepper",
+   "start": 3727,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "chilli potato",
+   "start": 3775,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "chivda",
+   "start": 3823,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC052",
+   "dish": "Rice flakes (Chiwda/Aval)",
+   "plate": false
+  },
+  {
+   "name": "chocolate cake",
+   "start": 3871,
+   "count": 42,
+   "kind": "exact",
+   "code": "ASC420",
+   "dish": "Chocolate cake",
+   "plate": false
+  },
+  {
+   "name": "chocolate chip cookie",
+   "start": 3913,
+   "count": 37,
+   "kind": "exact",
+   "code": "ASC440",
+   "dish": "Chocolate chip cookies",
+   "plate": false
+  },
+  {
+   "name": "chocolate mousse",
+   "start": 3950,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "chole bhature",
+   "start": 3992,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC162",
+   "dish": "Chickpeas curry (Safed channa curry)",
+   "plate": true
+  },
+  {
+   "name": "chop suey",
+   "start": 4040,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "chow mein",
+   "start": 4088,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC134",
+   "dish": "Vegetable chowmein",
+   "plate": false
+  },
+  {
+   "name": "churros",
+   "start": 4136,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "coconut chutney",
+   "start": 4178,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC386",
+   "dish": "Coconut chutney (Nariyal ki chutney)",
+   "plate": false
+  },
+  {
+   "name": "coconut water",
+   "start": 4226,
+   "count": 37,
+   "kind": "proxy",
+   "code": "ASC006",
+   "dish": "Fruit Punch (with fresh juices)",
+   "plate": false
+  },
+  {
+   "name": "coffee",
+   "start": 4263,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC002",
+   "dish": "Instant coffee",
+   "plate": false
+  },
+  {
+   "name": "cold coffee",
+   "start": 4311,
+   "count": 37,
+   "kind": "exact",
+   "code": "BFP013",
+   "dish": "Cold coffee (with cream)",
+   "plate": false
+  },
+  {
+   "name": "cooked oatmeal",
+   "start": 4348,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC050",
+   "dish": "Oatmeal Porridge",
+   "plate": false
+  },
+  {
+   "name": "cooked pasta",
+   "start": 4396,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC138",
+   "dish": "Penne platter",
+   "plate": false
+  },
+  {
+   "name": "corn",
+   "start": 4444,
+   "count": 44,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "cornflakes",
+   "start": 4488,
+   "count": 34,
+   "kind": "exact",
+   "code": "ASC051",
+   "dish": "Cornflakes with milk",
+   "plate": false
+  },
+  {
+   "name": "creme brulee",
+   "start": 4522,
+   "count": 42,
+   "kind": "proxy",
+   "code": "BFP345",
+   "dish": "Caramel custard (baked)",
+   "plate": false
+  },
+  {
+   "name": "cucumber",
+   "start": 4564,
+   "count": 45,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "cupcakes",
+   "start": 4609,
+   "count": 42,
+   "kind": "proxy",
+   "code": "ASC428",
+   "dish": "Sponge cake ",
+   "plate": false
+  },
+  {
+   "name": "curd rice",
+   "start": 4651,
+   "count": 37,
+   "kind": "exact",
+   "code": "ASC126",
+   "dish": "Curd rice (Dahi bhaat/Dahi chawal/ Perugu annam/Daddojanam/Thayir saadam)",
+   "plate": false
+  },
+  {
+   "name": "curd",
+   "start": 4688,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC388",
+   "dish": "Curd dip",
+   "plate": false
+  },
+  {
+   "name": "custard",
+   "start": 4736,
+   "count": 37,
+   "kind": "proxy",
+   "code": "BFP345",
+   "dish": "Caramel custard (baked)",
+   "plate": false
+  },
+  {
+   "name": "daal baati churma",
+   "start": 4773,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": true
+  },
+  {
+   "name": "daal puri",
+   "start": 4821,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC110",
+   "dish": "Dal stuffed poori",
+   "plate": false
+  },
+  {
+   "name": "dabeli",
+   "start": 4869,
+   "count": 34,
+   "kind": "proxy",
+   "code": "OSR112",
+   "dish": "Pav bhaji",
+   "plate": false
+  },
+  {
+   "name": "dahi vada",
+   "start": 4903,
+   "count": 36,
+   "kind": "exact",
+   "code": "ASC279",
+   "dish": "Dahi vadas/Dahi bhalla",
+   "plate": false
+  },
+  {
+   "name": "dal khichdi",
+   "start": 4939,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP554",
+   "dish": "Rice dal porridge (Chawal dal ki khichdi/khichri)",
+   "plate": false
+  },
+  {
+   "name": "dal makhani",
+   "start": 4987,
+   "count": 48,
+   "kind": "exact",
+   "code": "OSR139",
+   "dish": "Dal makhani",
+   "plate": false
+  },
+  {
+   "name": "dal tadka",
+   "start": 5035,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC155",
+   "dish": "Mixed dal",
+   "plate": false
+  },
+  {
+   "name": "dharwad pedha",
+   "start": 5083,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "dhokla",
+   "start": 5131,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP439",
+   "dish": "Khaman (dhokla)",
+   "plate": false
+  },
+  {
+   "name": "doodhpak",
+   "start": 5179,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC282",
+   "dish": "Rice kheer (Chawal ki kheer)",
+   "plate": false
+  },
+  {
+   "name": "double ka meetha",
+   "start": 5227,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "doughnut",
+   "start": 5275,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "dry potato",
+   "start": 5323,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC178",
+   "dish": "Dry potato (Sookhe aloo)",
+   "plate": false
+  },
+  {
+   "name": "dum aloo",
+   "start": 5371,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC214",
+   "dish": "Dum aloo",
+   "plate": false
+  },
+  {
+   "name": "dumplings",
+   "start": 5419,
+   "count": 47,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "edamame",
+   "start": 5466,
+   "count": 33,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "egg biryani",
+   "start": 5499,
+   "count": 35,
+   "kind": "proxy",
+   "code": "ASC122",
+   "dish": "Mutton biryani/biriyani",
+   "plate": false
+  },
+  {
+   "name": "egg fried rice",
+   "start": 5534,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC129",
+   "dish": "Chinese fried rice",
+   "plate": false
+  },
+  {
+   "name": "egg puff",
+   "start": 5582,
+   "count": 31,
+   "kind": "proxy",
+   "code": "ASC375",
+   "dish": "Vegetable burger",
+   "plate": false
+  },
+  {
+   "name": "espresso",
+   "start": 5613,
+   "count": 40,
+   "kind": "exact",
+   "code": "ASC003",
+   "dish": "Espreso coffee",
+   "plate": false
+  },
+  {
+   "name": "falafel",
+   "start": 5653,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "falooda",
+   "start": 5695,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "filter coffee",
+   "start": 5743,
+   "count": 36,
+   "kind": "exact",
+   "code": "ASC002",
+   "dish": "Instant coffee",
+   "plate": false
+  },
+  {
+   "name": "fish and chips",
+   "start": 5779,
+   "count": 42,
+   "kind": "exact",
+   "code": "ASC248",
+   "dish": "Fried fish and Chips (English Style) (Tali hui machli aur chips)",
+   "plate": false
+  },
+  {
+   "name": "fish curry",
+   "start": 5821,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC246",
+   "dish": "Fish curry (Machli curry)",
+   "plate": false
+  },
+  {
+   "name": "french fries",
+   "start": 5869,
+   "count": 35,
+   "kind": "proxy",
+   "code": "ASC178",
+   "dish": "Dry potato (Sookhe aloo)",
+   "plate": false
+  },
+  {
+   "name": "fresh lime soda",
+   "start": 5904,
+   "count": 33,
+   "kind": "proxy",
+   "code": "ASC006",
+   "dish": "Fruit Punch (with fresh juices)",
+   "plate": false
+  },
+  {
+   "name": "fried chicken",
+   "start": 5937,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC245",
+   "dish": "Fried chicken with tomato sauce (Fried chicken tamatar ki chutney kay saath)",
+   "plate": false
+  },
+  {
+   "name": "fried fish",
+   "start": 5985,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC247",
+   "dish": "Fried fish (Indian style) (Tali hui machli)",
+   "plate": false
+  },
+  {
+   "name": "fried rice",
+   "start": 6033,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC129",
+   "dish": "Chinese fried rice",
+   "plate": false
+  },
+  {
+   "name": "frozen yogurt",
+   "start": 6081,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "fruit juice",
+   "start": 6123,
+   "count": 34,
+   "kind": "proxy",
+   "code": "ASC006",
+   "dish": "Fruit Punch (with fresh juices)",
+   "plate": false
+  },
+  {
+   "name": "fruit salad",
+   "start": 6157,
+   "count": 34,
+   "kind": "exact",
+   "code": "ASC265",
+   "dish": "Fruit salad (Phalon ka salaad)",
+   "plate": false
+  },
+  {
+   "name": "gajar ka halwa",
+   "start": 6191,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC295",
+   "dish": "Carrot halwa (Gajar ka halwa)",
+   "plate": false
+  },
+  {
+   "name": "garlic bread",
+   "start": 6239,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "garlic naan",
+   "start": 6287,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC142",
+   "dish": "Naan",
+   "plate": false
+  },
+  {
+   "name": "garlic",
+   "start": 6335,
+   "count": 46,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "gavvalu",
+   "start": 6381,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "ghevar",
+   "start": 6429,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "ginger",
+   "start": 6477,
+   "count": 45,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "gobi manchurian",
+   "start": 6522,
+   "count": 48,
+   "kind": "proxy",
+   "code": "OSR111",
+   "dish": "Veg manchurian",
+   "plate": false
+  },
+  {
+   "name": "grape",
+   "start": 6570,
+   "count": 45,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "greek salad",
+   "start": 6615,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "green chutney",
+   "start": 6657,
+   "count": 47,
+   "kind": "exact",
+   "code": "BFP444",
+   "dish": "Coriander chutney (Hare dhaniye ki chutney)",
+   "plate": false
+  },
+  {
+   "name": "green salad",
+   "start": 6704,
+   "count": 28,
+   "kind": "proxy",
+   "code": "OSR092",
+   "dish": "Kale salad",
+   "plate": false
+  },
+  {
+   "name": "green tea",
+   "start": 6732,
+   "count": 34,
+   "kind": "proxy",
+   "code": "BFP007",
+   "dish": "Kashmiri tea (Kehwa)",
+   "plate": false
+  },
+  {
+   "name": "grilled sandwich",
+   "start": 6766,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC040",
+   "dish": "Cheese and tomato sandwich (toasted) (Cheese aur tamatar ke sandwich (toasted))",
+   "plate": false
+  },
+  {
+   "name": "guacamole",
+   "start": 6814,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "gujhia",
+   "start": 6856,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC280",
+   "dish": "Gunjia",
+   "plate": false
+  },
+  {
+   "name": "gulab jamun",
+   "start": 6904,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC348",
+   "dish": "Gulab Jamun with khoya",
+   "plate": false
+  },
+  {
+   "name": "hara bhara kabab",
+   "start": 6952,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC366",
+   "dish": "Vegetable cutlet",
+   "plate": false
+  },
+  {
+   "name": "hot and sour soup",
+   "start": 7000,
+   "count": 42,
+   "kind": "exact",
+   "code": "ASC092",
+   "dish": "Hot and sour soup",
+   "plate": false
+  },
+  {
+   "name": "hot chocolate",
+   "start": 7042,
+   "count": 41,
+   "kind": "exact",
+   "code": "ASC014",
+   "dish": "Hot cocoa",
+   "plate": false
+  },
+  {
+   "name": "hot dogs",
+   "start": 7083,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "hummus",
+   "start": 7131,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "ice cream",
+   "start": 7173,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP346",
+   "dish": "Vanilla ice cream without egg",
+   "plate": false
+  },
+  {
+   "name": "idiyappam",
+   "start": 7221,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "idli",
+   "start": 7269,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC144",
+   "dish": "Idli",
+   "plate": false
+  },
+  {
+   "name": "imarti",
+   "start": 7317,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "jalebi",
+   "start": 7365,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "jeera rice",
+   "start": 7413,
+   "count": 47,
+   "kind": "exact",
+   "code": "BFP134",
+   "dish": "Cumin pulao (Jeera/Zeera pulao)",
+   "plate": false
+  },
+  {
+   "name": "kaathi rolls",
+   "start": 7460,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC149",
+   "dish": "Paneer kaathi roll",
+   "plate": false
+  },
+  {
+   "name": "kachori",
+   "start": 7508,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC365",
+   "dish": "Khasta kachori",
+   "plate": false
+  },
+  {
+   "name": "kadai chicken",
+   "start": 7556,
+   "count": 34,
+   "kind": "proxy",
+   "code": "ASC240",
+   "dish": "Chicken curry",
+   "plate": false
+  },
+  {
+   "name": "kadai paneer",
+   "start": 7590,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC226",
+   "dish": "Kadhai Paneer",
+   "plate": false
+  },
+  {
+   "name": "kadhi pakoda",
+   "start": 7638,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC168",
+   "dish": "Besan kadhi with pakodies",
+   "plate": false
+  },
+  {
+   "name": "kadhi pakora",
+   "start": 7686,
+   "count": 36,
+   "kind": "exact",
+   "code": "ASC168",
+   "dish": "Besan kadhi with pakodies",
+   "plate": false
+  },
+  {
+   "name": "kajjikaya",
+   "start": 7722,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "kaju katli",
+   "start": 7770,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC339",
+   "dish": "Cashewnut burfi (Kaju burfi/Kaju katli)",
+   "plate": false
+  },
+  {
+   "name": "kakinada khaja",
+   "start": 7818,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "kalakand",
+   "start": 7866,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC346",
+   "dish": "Milk cake",
+   "plate": false
+  },
+  {
+   "name": "karela bharta",
+   "start": 7914,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP604",
+   "dish": "Stuffed bittergourd (dry) (Bharwa karela)",
+   "plate": false
+  },
+  {
+   "name": "kebabs",
+   "start": 7962,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC243",
+   "dish": "Chicken kebab",
+   "plate": false
+  },
+  {
+   "name": "keema",
+   "start": 8010,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP197",
+   "dish": "Minced meat ball curry",
+   "plate": false
+  },
+  {
+   "name": "khakhra",
+   "start": 8058,
+   "count": 48,
+   "kind": "exact",
+   "code": "OSR102",
+   "dish": "Khakhra",
+   "plate": false
+  },
+  {
+   "name": "khandvi",
+   "start": 8106,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "kheer",
+   "start": 8154,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC282",
+   "dish": "Rice kheer (Chawal ki kheer)",
+   "plate": false
+  },
+  {
+   "name": "khichdi",
+   "start": 8202,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP144",
+   "dish": "Plain khitchdi (Plain khichri/khichdi)",
+   "plate": false
+  },
+  {
+   "name": "khubani ka meetha",
+   "start": 8250,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "kiwi",
+   "start": 8298,
+   "count": 38,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "kofta",
+   "start": 8336,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP246",
+   "dish": "Potato kofta curry (Aloo kofta curry)",
+   "plate": false
+  },
+  {
+   "name": "kulfi",
+   "start": 8384,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC321",
+   "dish": "Kulfi",
+   "plate": false
+  },
+  {
+   "name": "kuzhi paniyaram",
+   "start": 8432,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "lasagna",
+   "start": 8480,
+   "count": 42,
+   "kind": "proxy",
+   "code": "BFP162",
+   "dish": "Lasagne with vegetables",
+   "plate": false
+  },
+  {
+   "name": "lassi",
+   "start": 8522,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC021",
+   "dish": "Sweet Lassi (Meethi lassi)",
+   "plate": false
+  },
+  {
+   "name": "latte",
+   "start": 8570,
+   "count": 40,
+   "kind": "proxy",
+   "code": "ASC002",
+   "dish": "Instant coffee",
+   "plate": false
+  },
+  {
+   "name": "ledikeni",
+   "start": 8610,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "lemon rice",
+   "start": 8658,
+   "count": 34,
+   "kind": "exact",
+   "code": "ASC124",
+   "dish": "Lemon rice (Pulihora, Elumichai sadam, Chitranna)",
+   "plate": false
+  },
+  {
+   "name": "lemon",
+   "start": 8692,
+   "count": 44,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "lemonade",
+   "start": 8736,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC008",
+   "dish": "Lemonade",
+   "plate": false
+  },
+  {
+   "name": "lettuce",
+   "start": 8784,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "litti chokha",
+   "start": 8826,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": true
+  },
+  {
+   "name": "lyangcha",
+   "start": 8874,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "maach jhol",
+   "start": 8922,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP223",
+   "dish": "Bengal fish curry (Bengali machli curry)",
+   "plate": false
+  },
+  {
+   "name": "mac and cheese",
+   "start": 8970,
+   "count": 42,
+   "kind": "proxy",
+   "code": "BFP157",
+   "dish": "Meat and macaroni casserole",
+   "plate": false
+  },
+  {
+   "name": "macaroni salad",
+   "start": 9012,
+   "count": 48,
+   "kind": "exact",
+   "code": "OSR087",
+   "dish": "Macaroni salad",
+   "plate": false
+  },
+  {
+   "name": "maggi noodles",
+   "start": 9060,
+   "count": 34,
+   "kind": "proxy",
+   "code": "BFP164",
+   "dish": "Home made plain noodles",
+   "plate": false
+  },
+  {
+   "name": "makki di roti sarson da saag",
+   "start": 9094,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC217",
+   "dish": "Sarson ka saag",
+   "plate": true
+  },
+  {
+   "name": "malai kofta",
+   "start": 9142,
+   "count": 35,
+   "kind": "proxy",
+   "code": "ASC199",
+   "dish": "Spinach kofta curry (Palak kofta curry)",
+   "plate": false
+  },
+  {
+   "name": "malapua",
+   "start": 9177,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC349",
+   "dish": "Mal pua",
+   "plate": false
+  },
+  {
+   "name": "mango lassi",
+   "start": 9225,
+   "count": 37,
+   "kind": "proxy",
+   "code": "ASC017",
+   "dish": "Mango milkshake (Aam milkshake)",
+   "plate": false
+  },
+  {
+   "name": "mango shake",
+   "start": 9262,
+   "count": 35,
+   "kind": "exact",
+   "code": "ASC017",
+   "dish": "Mango milkshake (Aam milkshake)",
+   "plate": false
+  },
+  {
+   "name": "mango",
+   "start": 9297,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "margherita pizza",
+   "start": 9345,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC376",
+   "dish": "Cheese pizza",
+   "plate": false
+  },
+  {
+   "name": "masala dosa",
+   "start": 9393,
+   "count": 47,
+   "kind": "exact",
+   "code": "ASC146",
+   "dish": "Masala dosa",
+   "plate": false
+  },
+  {
+   "name": "masala papad",
+   "start": 9440,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "matar paneer",
+   "start": 9488,
+   "count": 35,
+   "kind": "proxy",
+   "code": "ASC195",
+   "dish": "Paneer curry",
+   "plate": false
+  },
+  {
+   "name": "medu vada",
+   "start": 9523,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP436",
+   "dish": "Plain urad dal vada (Uzunne vada/Minapa garelu/Ulundu vadai/Medu vada)",
+   "plate": false
+  },
+  {
+   "name": "methi thepla",
+   "start": 9571,
+   "count": 37,
+   "kind": "proxy",
+   "code": "BFP110",
+   "dish": "Methi parantha/paratha",
+   "plate": false
+  },
+  {
+   "name": "milkshake",
+   "start": 9608,
+   "count": 35,
+   "kind": "exact",
+   "code": "BFP019",
+   "dish": "Flavoured milkshake",
+   "plate": false
+  },
+  {
+   "name": "mirchi bajji",
+   "start": 9643,
+   "count": 34,
+   "kind": "proxy",
+   "code": "ASC352",
+   "dish": "Onion pakora/pakoda (Pyaaz ke pakode)",
+   "plate": false
+  },
+  {
+   "name": "misal pav",
+   "start": 9677,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": true
+  },
+  {
+   "name": "mishti doi",
+   "start": 9725,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "misi roti",
+   "start": 9773,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "miso soup",
+   "start": 9821,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "mix veg curry",
+   "start": 9863,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC190",
+   "dish": "Pea potato curry (Aloo matar)",
+   "plate": false
+  },
+  {
+   "name": "modak",
+   "start": 9911,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "momos",
+   "start": 9959,
+   "count": 47,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "moong dal halwa",
+   "start": 10006,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC299",
+   "dish": "Moong dal halwa",
+   "plate": false
+  },
+  {
+   "name": "muffin",
+   "start": 10054,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "murukku",
+   "start": 10102,
+   "count": 48,
+   "kind": "exact",
+   "code": "OSR113",
+   "dish": "Rice murukku",
+   "plate": false
+  },
+  {
+   "name": "mutton curry",
+   "start": 10150,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC234",
+   "dish": "Mutton do piaza",
+   "plate": false
+  },
+  {
+   "name": "mysore pak",
+   "start": 10198,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "naan",
+   "start": 10246,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC142",
+   "dish": "Naan",
+   "plate": false
+  },
+  {
+   "name": "nachos",
+   "start": 10294,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "namkeen mixture",
+   "start": 10336,
+   "count": 36,
+   "kind": "proxy",
+   "code": "OSR114",
+   "dish": "Bhel puri ",
+   "plate": false
+  },
+  {
+   "name": "navratan korma",
+   "start": 10372,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "neer dosa",
+   "start": 10420,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP148",
+   "dish": "Plain dosa",
+   "plate": false
+  },
+  {
+   "name": "oats",
+   "start": 10468,
+   "count": 36,
+   "kind": "proxy",
+   "code": "ASC047",
+   "dish": "Cracked wheat porridge (Meetha daliya)",
+   "plate": false
+  },
+  {
+   "name": "omelette",
+   "start": 10504,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC061",
+   "dish": "Plain omelette/omlet",
+   "plate": false
+  },
+  {
+   "name": "onion pakoda",
+   "start": 10552,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC352",
+   "dish": "Onion pakora/pakoda (Pyaaz ke pakode)",
+   "plate": false
+  },
+  {
+   "name": "onion rings",
+   "start": 10600,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "onion",
+   "start": 10642,
+   "count": 46,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "orange juice",
+   "start": 10688,
+   "count": 39,
+   "kind": "proxy",
+   "code": "ASC006",
+   "dish": "Fruit Punch (with fresh juices)",
+   "plate": false
+  },
+  {
+   "name": "orange",
+   "start": 10727,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "pad thai",
+   "start": 10775,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "pakode",
+   "start": 10817,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC354",
+   "dish": "Mixed vegetable pakora/pakoda",
+   "plate": false
+  },
+  {
+   "name": "palak paneer",
+   "start": 10865,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC215",
+   "dish": "Spinach paneer (Palak paneer)",
+   "plate": false
+  },
+  {
+   "name": "pan cake",
+   "start": 10913,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC063",
+   "dish": "Pancake",
+   "plate": false
+  },
+  {
+   "name": "pan-fried prawns",
+   "start": 10961,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "paneer biryani",
+   "start": 11009,
+   "count": 37,
+   "kind": "proxy",
+   "code": "ASC123",
+   "dish": "Vegetable biryani/biriyani",
+   "plate": false
+  },
+  {
+   "name": "paneer burrito bowl",
+   "start": 11046,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC113",
+   "dish": "Boiled rice (Uble chawal)",
+   "plate": false
+  },
+  {
+   "name": "paneer butter masala",
+   "start": 11094,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC222",
+   "dish": "Paneer in butter sauce",
+   "plate": false
+  },
+  {
+   "name": "paneer masala",
+   "start": 11142,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC195",
+   "dish": "Paneer curry",
+   "plate": false
+  },
+  {
+   "name": "paneer pakora",
+   "start": 11190,
+   "count": 36,
+   "kind": "exact",
+   "code": "ASC359",
+   "dish": "Paneer pakora/pakoda",
+   "plate": false
+  },
+  {
+   "name": "paneer pizza",
+   "start": 11226,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP122",
+   "dish": "Pizza",
+   "plate": false
+  },
+  {
+   "name": "paneer tikka",
+   "start": 11274,
+   "count": 37,
+   "kind": "exact",
+   "code": "ASC381",
+   "dish": "Paneer shaslik/tikka",
+   "plate": false
+  },
+  {
+   "name": "pani puri",
+   "start": 11311,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "panna cotta",
+   "start": 11359,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "papad",
+   "start": 11401,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "papaya",
+   "start": 11449,
+   "count": 35,
+   "kind": "proxy",
+   "code": "ASC265",
+   "dish": "Fruit salad (Phalon ka salaad)",
+   "plate": false
+  },
+  {
+   "name": "papdi chaat",
+   "start": 11484,
+   "count": 48,
+   "kind": "proxy",
+   "code": "OSR148",
+   "dish": "Papdi",
+   "plate": false
+  },
+  {
+   "name": "paprika",
+   "start": 11532,
+   "count": 46,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "paratha",
+   "start": 11578,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC097",
+   "dish": "Plain parantha/paratha",
+   "plate": false
+  },
+  {
+   "name": "patrode",
+   "start": 11626,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "pav bhaji",
+   "start": 11674,
+   "count": 48,
+   "kind": "exact",
+   "code": "OSR112",
+   "dish": "Pav bhaji",
+   "plate": true
+  },
+  {
+   "name": "payasam",
+   "start": 11722,
+   "count": 36,
+   "kind": "proxy",
+   "code": "ASC282",
+   "dish": "Rice kheer (Chawal ki kheer)",
+   "plate": false
+  },
+  {
+   "name": "peanut chikki",
+   "start": 11758,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC382",
+   "dish": "Peanut brittle (Moongfali ki chikki)",
+   "plate": false
+  },
+  {
+   "name": "pear",
+   "start": 11806,
+   "count": 47,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "peas",
+   "start": 11853,
+   "count": 46,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "peda",
+   "start": 11899,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "pepperoni pizza",
+   "start": 11947,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP122",
+   "dish": "Pizza",
+   "plate": false
+  },
+  {
+   "name": "pesarattu",
+   "start": 11995,
+   "count": 31,
+   "kind": "exact",
+   "code": "OSR103",
+   "dish": "Moong bean dosa (Pesarattu)",
+   "plate": false
+  },
+  {
+   "name": "phirni",
+   "start": 12026,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC292",
+   "dish": "Phirni",
+   "plate": false
+  },
+  {
+   "name": "pho",
+   "start": 12074,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "phulka",
+   "start": 12116,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC096",
+   "dish": "Chapati/Roti",
+   "plate": false
+  },
+  {
+   "name": "pineapple",
+   "start": 12164,
+   "count": 45,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "pithe",
+   "start": 12209,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "pizza",
+   "start": 12257,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP122",
+   "dish": "Pizza",
+   "plate": false
+  },
+  {
+   "name": "poha",
+   "start": 12305,
+   "count": 47,
+   "kind": "exact",
+   "code": "BFP044",
+   "dish": "Poha",
+   "plate": false
+  },
+  {
+   "name": "pomegranate",
+   "start": 12352,
+   "count": 41,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "pongal",
+   "start": 12393,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "poornalu",
+   "start": 12441,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "pootharekulu",
+   "start": 12489,
+   "count": 48,
+   "kind": "exact",
+   "code": "OSR015",
+   "dish": "Putharekulu",
+   "plate": false
+  },
+  {
+   "name": "popcorn",
+   "start": 12537,
+   "count": 37,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "potato wedges",
+   "start": 12574,
+   "count": 33,
+   "kind": "proxy",
+   "code": "BFP287",
+   "dish": "Roast potatoes ",
+   "plate": false
+  },
+  {
+   "name": "prawn curry",
+   "start": 12607,
+   "count": 32,
+   "kind": "exact",
+   "code": "BFP230",
+   "dish": "Prawn curry (with coconut) (Jhinga curry)",
+   "plate": false
+  },
+  {
+   "name": "puran poli",
+   "start": 12639,
+   "count": 35,
+   "kind": "exact",
+   "code": "ASC467",
+   "dish": "Sweet split chickpea roti (Sweet channa dal roti/Puranpoli)",
+   "plate": false
+  },
+  {
+   "name": "puri bhaji",
+   "start": 12674,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC107",
+   "dish": "Poori",
+   "plate": true
+  },
+  {
+   "name": "puttu",
+   "start": 12722,
+   "count": 36,
+   "kind": "proxy",
+   "code": "BFP041",
+   "dish": "Rice upma",
+   "plate": false
+  },
+  {
+   "name": "quesadilla",
+   "start": 12758,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "rabri",
+   "start": 12800,
+   "count": 48,
+   "kind": "exact",
+   "code": "OSR025",
+   "dish": "Thickened sweetened milk (Rabri)",
+   "plate": false
+  },
+  {
+   "name": "radish",
+   "start": 12848,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "ragda pattice",
+   "start": 12896,
+   "count": 36,
+   "kind": "proxy",
+   "code": "OSR112",
+   "dish": "Pav bhaji",
+   "plate": false
+  },
+  {
+   "name": "raita",
+   "start": 12932,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP303",
+   "dish": "Cucumber and yogurt salad (Kheere aur dahi ka salad)",
+   "plate": false
+  },
+  {
+   "name": "raj kachori",
+   "start": 12980,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC365",
+   "dish": "Khasta kachori",
+   "plate": false
+  },
+  {
+   "name": "rajma chawal",
+   "start": 13028,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC165",
+   "dish": "Kidney bean curry (Rajmah curry)",
+   "plate": true
+  },
+  {
+   "name": "rajma",
+   "start": 13076,
+   "count": 47,
+   "kind": "exact",
+   "code": "ASC165",
+   "dish": "Kidney bean curry (Rajmah curry)",
+   "plate": false
+  },
+  {
+   "name": "ras malai",
+   "start": 13123,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP393",
+   "dish": "Rasmalai",
+   "plate": false
+  },
+  {
+   "name": "rasam",
+   "start": 13171,
+   "count": 31,
+   "kind": "exact",
+   "code": "BFP176",
+   "dish": "Rasam with tamarind (Puli rasam/ Chintapandu rasam/ Charu/Saaru)",
+   "plate": false
+  },
+  {
+   "name": "rasgulla",
+   "start": 13202,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP392",
+   "dish": "Rasgulla",
+   "plate": false
+  },
+  {
+   "name": "rava dosa",
+   "start": 13250,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC147",
+   "dish": "Semolina dosa (Suji/Rava dosa)",
+   "plate": false
+  },
+  {
+   "name": "ravioli",
+   "start": 13298,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "red velvet cake",
+   "start": 13340,
+   "count": 42,
+   "kind": "proxy",
+   "code": "ASC420",
+   "dish": "Chocolate cake",
+   "plate": false
+  },
+  {
+   "name": "rice bowl",
+   "start": 13382,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC113",
+   "dish": "Boiled rice (Uble chawal)",
+   "plate": false
+  },
+  {
+   "name": "rice cooked",
+   "start": 13430,
+   "count": 47,
+   "kind": "exact",
+   "code": "ASC113",
+   "dish": "Boiled rice (Uble chawal)",
+   "plate": false
+  },
+  {
+   "name": "risotto",
+   "start": 13477,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "rusk",
+   "start": 13519,
+   "count": 35,
+   "kind": "proxy",
+   "code": "ASC453",
+   "dish": "Coffee biscuit",
+   "plate": false
+  },
+  {
+   "name": "sabudana khichdi",
+   "start": 13554,
+   "count": 46,
+   "kind": "exact",
+   "code": "OSR099",
+   "dish": "Sago khitchdi/khichri (Sabudana khitchdi/khichri)",
+   "plate": false
+  },
+  {
+   "name": "sabudana vada",
+   "start": 13600,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC379",
+   "dish": "Peanut sago vada (Sabudana mungfali vada)",
+   "plate": false
+  },
+  {
+   "name": "sambar rice",
+   "start": 13648,
+   "count": 34,
+   "kind": "proxy",
+   "code": "ASC167",
+   "dish": "Sambar",
+   "plate": false
+  },
+  {
+   "name": "sambar",
+   "start": 13682,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC167",
+   "dish": "Sambar",
+   "plate": false
+  },
+  {
+   "name": "samosa",
+   "start": 13730,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC361",
+   "dish": "Potato samosa (Aloo ka samosa)",
+   "plate": false
+  },
+  {
+   "name": "sandesh",
+   "start": 13778,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "sandwich",
+   "start": 13826,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC036",
+   "dish": "Vegetable and mayonnaise sandwich",
+   "plate": false
+  },
+  {
+   "name": "sashimi",
+   "start": 13874,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "scrambled eggs",
+   "start": 13916,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC059",
+   "dish": "Scrambled egg (Ande ki bhurji)",
+   "plate": false
+  },
+  {
+   "name": "seekh kebab",
+   "start": 13964,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP199",
+   "dish": "Mutton seekh kebab",
+   "plate": false
+  },
+  {
+   "name": "set dosa",
+   "start": 14012,
+   "count": 48,
+   "kind": "proxy",
+   "code": "BFP148",
+   "dish": "Plain dosa",
+   "plate": false
+  },
+  {
+   "name": "sev puri",
+   "start": 14060,
+   "count": 48,
+   "kind": "proxy",
+   "code": "OSR114",
+   "dish": "Bhel puri ",
+   "plate": false
+  },
+  {
+   "name": "shahi paneer",
+   "start": 14108,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC195",
+   "dish": "Paneer curry",
+   "plate": false
+  },
+  {
+   "name": "shankarpali",
+   "start": 14156,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "sheer khurma",
+   "start": 14204,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "sheera",
+   "start": 14252,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC293",
+   "dish": "Semolina halwa (Suji ka halwa)",
+   "plate": false
+  },
+  {
+   "name": "shelled soy bean",
+   "start": 14300,
+   "count": 47,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "shrikhand",
+   "start": 14347,
+   "count": 48,
+   "kind": "exact",
+   "code": "OSR024",
+   "dish": "Sweetened yogurt (Shrikhand)",
+   "plate": false
+  },
+  {
+   "name": "sohan halwa",
+   "start": 14395,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "sohan papdi",
+   "start": 14443,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "solkadhi",
+   "start": 14491,
+   "count": 46,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "spaghetti",
+   "start": 14537,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP155",
+   "dish": "Spaghetti bolognese",
+   "plate": false
+  },
+  {
+   "name": "spinach",
+   "start": 14585,
+   "count": 47,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "spring rolls",
+   "start": 14632,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC383",
+   "dish": "Spring roll",
+   "plate": false
+  },
+  {
+   "name": "sprouts",
+   "start": 14680,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC259",
+   "dish": "Sprouted moong salad ",
+   "plate": false
+  },
+  {
+   "name": "stuffed karela",
+   "start": 14728,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP604",
+   "dish": "Stuffed bittergourd (dry) (Bharwa karela)",
+   "plate": false
+  },
+  {
+   "name": "sugarcane juice",
+   "start": 14776,
+   "count": 35,
+   "kind": "proxy",
+   "code": "ASC006",
+   "dish": "Fruit Punch (with fresh juices)",
+   "plate": false
+  },
+  {
+   "name": "sunny side up eggs",
+   "start": 14811,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC057",
+   "dish": "Fried Egg ",
+   "plate": false
+  },
+  {
+   "name": "sushi",
+   "start": 14859,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "sutar feni",
+   "start": 14901,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "sweet potatoes",
+   "start": 14949,
+   "count": 47,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "swiss roll",
+   "start": 14996,
+   "count": 39,
+   "kind": "exact",
+   "code": "ASC429",
+   "dish": "Swiss roll",
+   "plate": false
+  },
+  {
+   "name": "taco",
+   "start": 15035,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "takoyaki",
+   "start": 15083,
+   "count": 42,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "tamarind rice",
+   "start": 15125,
+   "count": 32,
+   "kind": "exact",
+   "code": "ASC127",
+   "dish": "Tamarind rice (Chintapandu pulihora/Puliyodharai/Puli sadam/Huli anna)",
+   "plate": false
+  },
+  {
+   "name": "tandoori chicken",
+   "start": 15157,
+   "count": 34,
+   "kind": "exact",
+   "code": "ASC241",
+   "dish": "Tandoori chicken",
+   "plate": false
+  },
+  {
+   "name": "thali",
+   "start": 15191,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": true
+  },
+  {
+   "name": "thukpa",
+   "start": 15239,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "tiramisu",
+   "start": 15287,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "toast",
+   "start": 15335,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "tomato",
+   "start": 15383,
+   "count": 47,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "turnip",
+   "start": 15430,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "unni appam",
+   "start": 15478,
+   "count": 48,
+   "kind": "proxy",
+   "code": "OSR110",
+   "dish": "Banana appam",
+   "plate": false
+  },
+  {
+   "name": "upma",
+   "start": 15526,
+   "count": 36,
+   "kind": "exact",
+   "code": "BFP039",
+   "dish": "Semolina upma (Suji/Rava upma)",
+   "plate": false
+  },
+  {
+   "name": "uttapam",
+   "start": 15562,
+   "count": 48,
+   "kind": "exact",
+   "code": "BFP152",
+   "dish": "Uttapam",
+   "plate": false
+  },
+  {
+   "name": "vada pav",
+   "start": 15610,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": true
+  },
+  {
+   "name": "veg manchurian",
+   "start": 15658,
+   "count": 36,
+   "kind": "proxy",
+   "code": "ASC224",
+   "dish": "Chilli paneer",
+   "plate": false
+  },
+  {
+   "name": "veg puff",
+   "start": 15694,
+   "count": 48,
+   "kind": "proxy",
+   "code": "ASC375",
+   "dish": "Vegetable burger",
+   "plate": false
+  },
+  {
+   "name": "vegetable biryani",
+   "start": 15742,
+   "count": 34,
+   "kind": "exact",
+   "code": "ASC123",
+   "dish": "Vegetable biryani/biriyani",
+   "plate": false
+  },
+  {
+   "name": "vegetable fried rice",
+   "start": 15776,
+   "count": 37,
+   "kind": "exact",
+   "code": "ASC129",
+   "dish": "Chinese fried rice",
+   "plate": false
+  },
+  {
+   "name": "vegetable pulao",
+   "start": 15813,
+   "count": 34,
+   "kind": "exact",
+   "code": "ASC115",
+   "dish": "Mixed vegetable pulao",
+   "plate": false
+  },
+  {
+   "name": "veggie burger",
+   "start": 15847,
+   "count": 48,
+   "kind": "exact",
+   "code": "ASC375",
+   "dish": "Vegetable burger",
+   "plate": false
+  },
+  {
+   "name": "waffle",
+   "start": 15895,
+   "count": 48,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  },
+  {
+   "name": "watermelon",
+   "start": 15943,
+   "count": 45,
+   "kind": "none",
+   "code": null,
+   "dish": null,
+   "plate": false
+  }
+ ],
+ "classifier": {
+  "count": 359,
+  "dim": 512
+ },
+ "photoContextWeight": 1.0
+}
